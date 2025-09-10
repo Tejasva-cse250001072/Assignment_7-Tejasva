@@ -15,14 +15,14 @@ int main(){
     cout<<"The random array is:\n[";
     for (auto&i:arr){
         i=distrib(gen);
-        cout<<i<<', ';
+        cout<<i<<", ";
     }
     cout<<"\b\b]\n";
     sort(arr.begin(),arr.end());
     //print the sorted array
-    cout<<"The sorted array is:\n";
+    cout<<"The sorted array is:\n[";
         for (const auto&i:arr){
-        cout<<i<<', ';
+        cout<<i<<", ";
     }
     cout<<"\b\b]\n";
     return 0;
